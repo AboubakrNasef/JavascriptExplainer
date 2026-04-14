@@ -1,0 +1,242 @@
+<mxfile host="draw.io" modified="2026-04-14" agent="Claude Code" version="25.0" type="device">
+  <diagram id="javascript-concepts" name="JavaScript Main Topics">
+    <mxGraphModel dx="1200" dy="800" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1600" pageHeight="1200" background="ffffff" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+
+        <!-- Central Node -->
+        <mxCell id="javascript" value="JAVASCRIPT" style="rounded=1;whiteSpace=wrap;html=1;fontSize=20;fontStyle=bold;fillColor=#2196F3;fontColor=white;strokeWidth=3;" vertex="1" parent="1">
+          <mxGeometry x="700" y="500" width="200" height="80" as="geometry"/>
+        </mxCell>
+
+        <!-- 1. DATA TYPES & VALUES -->
+        <mxCell id="dataTypes" value="Data Types &amp; Values" style="rounded=1;whiteSpace=wrap;html=1;fontSize=14;fontStyle=bold;fillColor=#FF9800;fontColor=white;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="100" y="200" width="160" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="dt1" value="Primitives&#10;(String, Number, Boolean, null, undefined, Symbol)" style="rounded=1;whiteSpace=wrap;html=1;fontSize=11;fillColor=#FFE0B2;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="50" y="100" width="140" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="dt2" value="Objects&#10;(Objects, Arrays, Functions)" style="rounded=1;whiteSpace=wrap;html=1;fontSize=11;fillColor=#FFE0B2;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="200" y="100" width="140" height="60" as="geometry"/>
+        </mxCell>
+
+        <!-- 2. VARIABLES & SCOPE -->
+        <mxCell id="scope" value="Variables &amp; Scope" style="rounded=1;whiteSpace=wrap;html=1;fontSize=14;fontStyle=bold;fillColor=#4CAF50;fontColor=white;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="320" y="100" width="160" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="sc1" value="var, let, const" style="rounded=1;whiteSpace=wrap;html=1;fontSize=11;fillColor=#C8E6C9;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="300" y="20" width="100" height="40" as="geometry"/>
+        </mxCell>
+        <mxCell id="sc2" value="Global, Function, Block Scope&#10;Hoisting, Closure" style="rounded=1;whiteSpace=wrap;html=1;fontSize=11;fillColor=#C8E6C9;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="410" y="20" width="130" height="60" as="geometry"/>
+        </mxCell>
+
+        <!-- 3. FUNCTIONS -->
+        <mxCell id="functions" value="Functions" style="rounded=1;whiteSpace=wrap;html=1;fontSize=14;fontStyle=bold;fillColor=#9C27B0;fontColor=white;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="550" y="100" width="160" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="fn1" value="Function Declaration&#10;Arrow Functions" style="rounded=1;whiteSpace=wrap;html=1;fontSize=11;fillColor=#E1BEE7;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="520" y="20" width="130" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="fn2" value="Parameters, Return&#10;Callbacks, Higher-Order" style="rounded=1;whiteSpace=wrap;html=1;fontSize=11;fillColor=#E1BEE7;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="660" y="20" width="130" height="60" as="geometry"/>
+        </mxCell>
+
+        <!-- 4. OBJECTS & ARRAYS -->
+        <mxCell id="objArray" value="Objects &amp; Arrays" style="rounded=1;whiteSpace=wrap;html=1;fontSize=14;fontStyle=bold;fillColor=#F44336;fontColor=white;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="780" y="100" width="160" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="oa1" value="Object Creation&#10;Properties, Methods" style="rounded=1;whiteSpace=wrap;html=1;fontSize=11;fillColor=#FFCDD2;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="750" y="20" width="130" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="oa2" value="Array Methods&#10;(map, filter, reduce, etc)" style="rounded=1;whiteSpace=wrap;html=1;fontSize=11;fillColor=#FFCDD2;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="890" y="20" width="130" height="60" as="geometry"/>
+        </mxCell>
+
+        <!-- 5. OOP & PROTOTYPES -->
+        <mxCell id="oop" value="OOP &amp; Prototypes" style="rounded=1;whiteSpace=wrap;html=1;fontSize=14;fontStyle=bold;fillColor=#00BCD4;fontColor=white;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="1000" y="100" width="160" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="oop1" value="Classes, Constructors" style="rounded=1;whiteSpace=wrap;html=1;fontSize=11;fillColor=#B2EBF2;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="970" y="20" width="120" height="40" as="geometry"/>
+        </mxCell>
+        <mxCell id="oop2" value="Inheritance, Prototypal Chain" style="rounded=1;whiteSpace=wrap;html=1;fontSize=11;fillColor=#B2EBF2;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="1100" y="20" width="120" height="40" as="geometry"/>
+        </mxCell>
+
+        <!-- 6. ASYNC PROGRAMMING -->
+        <mxCell id="async" value="Async Programming" style="rounded=1;whiteSpace=wrap;html=1;fontSize=14;fontStyle=bold;fillColor=#673AB7;fontColor=white;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="100" y="800" width="160" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="as1" value="Promises&#10;async/await" style="rounded=1;whiteSpace=wrap;html=1;fontSize=11;fillColor=#D1C4E9;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="50" y="900" width="120" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="as2" value="Callbacks, setTimeout&#10;Event Loop" style="rounded=1;whiteSpace=wrap;html=1;fontSize=11;fillColor=#D1C4E9;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="180" y="900" width="120" height="60" as="geometry"/>
+        </mxCell>
+
+        <!-- 7. ERROR HANDLING -->
+        <mxCell id="errorH" value="Error Handling" style="rounded=1;whiteSpace=wrap;html=1;fontSize=14;fontStyle=bold;fillColor=#FF5722;fontColor=white;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="320" y="800" width="160" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="eh1" value="try/catch/finally" style="rounded=1;whiteSpace=wrap;html=1;fontSize=11;fillColor=#FFCCBC;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="300" y="900" width="120" height="40" as="geometry"/>
+        </mxCell>
+        <mxCell id="eh2" value="throw, Custom Errors" style="rounded=1;whiteSpace=wrap;html=1;fontSize=11;fillColor=#FFCCBC;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="430" y="900" width="120" height="40" as="geometry"/>
+        </mxCell>
+
+        <!-- 8. DOM & EVENTS -->
+        <mxCell id="dom" value="DOM &amp; Events" style="rounded=1;whiteSpace=wrap;html=1;fontSize=14;fontStyle=bold;fillColor=#795548;fontColor=white;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="540" y="800" width="160" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="dom1" value="DOM Manipulation&#10;Selectors, Properties" style="rounded=1;whiteSpace=wrap;html=1;fontSize=11;fillColor=#D7CCC8;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="510" y="900" width="120" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="dom2" value="Event Handling&#10;Event Delegation" style="rounded=1;whiteSpace=wrap;html=1;fontSize=11;fillColor=#D7CCC8;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="640" y="900" width="120" height="60" as="geometry"/>
+        </mxCell>
+
+        <!-- 9. OPERATORS & CONTROL FLOW -->
+        <mxCell id="operators" value="Operators &amp; Control" style="rounded=1;whiteSpace=wrap;html=1;fontSize=14;fontStyle=bold;fillColor=#3F51B5;fontColor=white;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="760" y="800" width="160" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="op1" value="Arithmetic, Comparison&#10;Logical, Ternary" style="rounded=1;whiteSpace=wrap;html=1;fontSize=11;fillColor=#C5CAE9;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="730" y="900" width="120" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="op2" value="if/else, switch&#10;for, while, do-while" style="rounded=1;whiteSpace=wrap;html=1;fontSize=11;fillColor=#C5CAE9;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="860" y="900" width="120" height="60" as="geometry"/>
+        </mxCell>
+
+        <!-- 10. ES6+ FEATURES -->
+        <mxCell id="es6" value="ES6+ Features" style="rounded=1;whiteSpace=wrap;html=1;fontSize=14;fontStyle=bold;fillColor=#009688;fontColor=white;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="980" y="800" width="160" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="es1" value="Destructuring, Spread&#10;Template Literals" style="rounded=1;whiteSpace=wrap;html=1;fontSize=11;fillColor=#B2DFDB;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="950" y="900" width="120" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="es2" value="Modules (import/export)&#10;Generators" style="rounded=1;whiteSpace=wrap;html=1;fontSize=11;fillColor=#B2DFDB;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="1080" y="900" width="120" height="60" as="geometry"/>
+        </mxCell>
+
+        <!-- EDGES FROM CENTER -->
+        <mxCell id="edge1" edge="1" parent="1" source="javascript" target="dataTypes">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="edge2" edge="1" parent="1" source="javascript" target="scope">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="edge3" edge="1" parent="1" source="javascript" target="functions">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="edge4" edge="1" parent="1" source="javascript" target="objArray">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="edge5" edge="1" parent="1" source="javascript" target="oop">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="edge6" edge="1" parent="1" source="javascript" target="async">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="edge7" edge="1" parent="1" source="javascript" target="errorH">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="edge8" edge="1" parent="1" source="javascript" target="dom">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="edge9" edge="1" parent="1" source="javascript" target="operators">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="edge10" edge="1" parent="1" source="javascript" target="es6">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+
+        <!-- EDGES TO SUBTOPICS -->
+        <mxCell id="edge11" edge="1" parent="1" source="dataTypes" target="dt1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="edge12" edge="1" parent="1" source="dataTypes" target="dt2">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="edge13" edge="1" parent="1" source="scope" target="sc1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="edge14" edge="1" parent="1" source="scope" target="sc2">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="edge15" edge="1" parent="1" source="functions" target="fn1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="edge16" edge="1" parent="1" source="functions" target="fn2">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="edge17" edge="1" parent="1" source="objArray" target="oa1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="edge18" edge="1" parent="1" source="objArray" target="oa2">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="edge19" edge="1" parent="1" source="oop" target="oop1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="edge20" edge="1" parent="1" source="oop" target="oop2">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="edge21" edge="1" parent="1" source="async" target="as1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="edge22" edge="1" parent="1" source="async" target="as2">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="edge23" edge="1" parent="1" source="errorH" target="eh1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="edge24" edge="1" parent="1" source="errorH" target="eh2">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="edge25" edge="1" parent="1" source="dom" target="dom1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="edge26" edge="1" parent="1" source="dom" target="dom2">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="edge27" edge="1" parent="1" source="operators" target="op1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="edge28" edge="1" parent="1" source="operators" target="op2">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="edge29" edge="1" parent="1" source="es6" target="es1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="edge30" edge="1" parent="1" source="es6" target="es2">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+
+        <!-- CROSS-TOPIC RELATIONSHIPS -->
+        <mxCell id="edge31" edge="1" parent="1" source="scope" target="functions" style="dashed=1;strokeColor=#999999;">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="edge32" edge="1" parent="1" source="functions" target="objArray" style="dashed=1;strokeColor=#999999;">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="edge33" edge="1" parent="1" source="objArray" target="oop" style="dashed=1;strokeColor=#999999;">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="edge34" edge="1" parent="1" source="async" target="errorH" style="dashed=1;strokeColor=#999999;">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

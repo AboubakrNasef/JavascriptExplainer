@@ -1,0 +1,130 @@
+.code-section {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  overflow: hidden;
+}
+
+.code-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 15px;
+  flex-shrink: 0;
+}
+
+.code-section h2 {
+  color: #333;
+  font-size: 1.3em;
+  margin: 0;
+  flex: 1;
+}
+
+.code-editor-wrapper {
+  flex: 1;
+  margin-bottom: 15px;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  overflow: hidden;
+  min-height: 0;
+}
+
+.code-block {
+  height: 100%;
+  font-size: 13px !important;
+}
+
+/* CodeMirror Customization */
+.code-block .cm-editor {
+  height: 100%;
+  background: #1e1e1e !important;
+  border-radius: 5px;
+}
+
+.code-block .cm-gutters {
+  background: #252526 !important;
+  border-right: 1px solid #3e3e42 !important;
+}
+
+.code-block .cm-lineNumber {
+  color: #858585 !important;
+  min-width: 45px !important;
+}
+
+.code-block .cm-activeLineGutter {
+  background: #2d2d30 !important;
+}
+
+.code-block .cm-cursor {
+  border-left: 2px solid #d4d4d4 !important;
+}
+
+.code-block .cm-selectionBackground {
+  background: #264f78 !important;
+}
+
+.code-block ::-webkit-scrollbar {
+  width: 12px;
+  height: 12px;
+}
+
+.code-block ::-webkit-scrollbar-track {
+  background: #1e1e1e;
+}
+
+.code-block ::-webkit-scrollbar-thumb {
+  background: #464647;
+  border-radius: 6px;
+}
+
+.code-block ::-webkit-scrollbar-thumb:hover {
+  background: #5a5a5a;
+}
+
+.run-btn {
+  background: #667eea;
+  color: white;
+  border: none;
+  padding: 12px 24px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 600;
+  transition: background 0.3s ease;
+  flex-shrink: 0;
+}
+
+.run-btn:hover {
+  background: #764ba2;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(102, 126, 234, 0.4);
+}
+
+.run-btn:active {
+  transform: translateY(0);
+}
+
+.reset-btn {
+  background: #f0f0f0;
+  color: #666;
+  border: 1px solid #ddd;
+  padding: 8px 16px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 13px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+  flex-shrink: 0;
+  margin-left: 10px;
+}
+
+.reset-btn:hover {
+  background: #e0e0e0;
+  color: #333;
+  border-color: #999;
+}
+
+.reset-btn:active {
+  transform: scale(0.98);
+}
